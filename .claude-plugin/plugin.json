@@ -1,6 +1,7 @@
 {
   "name": "asospy",
-  "version": "1.0.0",
+  "displayName": "ASOSpy",
+  "version": "1.0.1",
   "description": "App Store and Google Play market intelligence for Claude: find apps, read installs and revenue estimates, top charts, keyword research, user reviews and ad data through the ASOSpy MCP server, with six research skills.",
   "author": {
     "name": "ASOSpy LLC",
@@ -9,8 +10,15 @@
   "homepage": "https://asospy.com/mcp",
   "repository": "https://github.com/asospy/asospy-agent-skills",
   "license": "MIT",
-  "keywords": ["aso", "app store", "google play", "keywords", "app intelligence", "mcp"],
-  "icon": "./assets/logo.png",
+  "keywords": [
+    "aso",
+    "app store",
+    "google play",
+    "keywords",
+    "app intelligence",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://asospy.com/mcp",
   "supportUrl": "https://asospy.com/contact-us",
   "privacyPolicyUrl": "https://asospy.com/privacy-policy",
